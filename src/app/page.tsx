@@ -1,6 +1,7 @@
 import FeaturedCourses from '@/components/FeaturedCourses'
 import HeroSection from '@/components/HeroSection'
 import MusicSchoolTestimonialCards from '@/components/TestimonialCards'
+import UpcomingWebinars from '@/components/UpcomingWebinars'
 import WhyChooseUs from '@/components/WhyChooseUs'
 import React from 'react'
 
@@ -11,6 +12,7 @@ function page() {
       <FeaturedCourses />
       <WhyChooseUs />
       <MusicSchoolTestimonialCards />
+      <UpcomingWebinars />
     </main>
   )
 }
